@@ -1,9 +1,7 @@
 # Dae-skills
 
-[![dae-studio](https://img.shields.io/badge/dae--studio-v1.0.3-111111.svg?style=flat-square)](dae-studio/VERSION)
+[![dae-studio](https://img.shields.io/badge/dae--studio-v1.0.4-111111.svg?style=flat-square)](dae-studio/VERSION)
 [![skills](https://img.shields.io/badge/skills-2-111111.svg?style=flat-square)](#全部技能)
-
-**作者**：Dae.
 
 Dae 的实用技能合集。一个技能一个目录，互不依赖；可以整套装，也可以只拿其中一个。
 
@@ -17,13 +15,30 @@ Dae 的实用技能合集。一个技能一个目录，互不依赖；可以整�
 |---|---|---|
 | **dae-studio** | 给客户定制的专属内容生产系统：选题 → 写稿 → 标题与发布检查 → 复盘，分步交付，带客户长期记忆 | [`dae-studio/`](dae-studio/) |
 
-dae-studio 的几个特点：
+一个技能，里面是十几条按需启用的短链。**不用记命令**，说人话就行：
 
-- 每次只走一步，每步只交一个能用的东西，用户确认了再往下；
-- 客户档案、客户配置、成长记录放在**包外**的 `client/`，升级框架不会碰客户资料；
-- 客户改过的模板不会被覆盖，新版本并列 `.new` 等客户合并；
-- 十项质量红线：不编、不泛、兑现、可执行、合规、不施压等；
-- 客户侧看不到任何技术标识，被问“你是什么技能”只答系统名。
+| 你说什么 | 它给你什么 | 你不用做什么 |
+|---|---|---|
+| 我们开始吧 / 第一次用 | 读档案，生成客户配置、称呼和系统名，最多 6 行欢迎语 | 不用填前采表、不用重新介绍自己 |
+| 今天拍什么 | 只给 1 个推荐选题 + 为什么是它 | 不用在一堆选题里自己挑 |
+| 这条想做，帮我搭结构 | 开头 3 句 + 4 行结构，你点头再往下 | 不用一次拿完整稿再大改 |
+| 帮我写这条 60 秒口播 | 可直接念的整稿，附口播提示 | 不用自己想开头 |
+| 这稿行不行 / 帮我看下 | 1 句诊断 + 1 处最影响效果的改法 | 不用看十几条批注 |
+| 给我标题 | 一个平台的标题 + 封面文字，附选用理由 | 不用一次拿八个平台 |
+| 发布前帮我过一遍 | 违规风险逐句标出 + 最小改法 | 不用怕发出去被限流 |
+| 这条发了，复盘一下 | 下一条改哪一点 + 观察什么信号 | 不用把数据自己对比一遍 |
+| 我想做成系列 | 固定什么、换什么、能拍几期、第一期怎么拍 | 不用每周现想 |
+| 我想接活 / 怎么变现 | 曝光、需求、成交分开看，给一条能验证的承接路径 | 不用先改账号定位 |
+| 我有一堆零散素材 | 先进“任务卡 → 试录 → 打标 → 试重组”，再批量 | 不用先买设备、先重拍 |
+| 拆一下这个对标账号 | 借它哪个机制、换掉什么、用你的哪件事接住 | 不用照抄别人的选题 |
+| 上次那事后来怎么样了 | 回读成长记录，接着上次的进度 | 不用重复讲背景 |
+| 到哪了 / 上一步 / 展开 / 直接出 / 记住这个 | 五个通用短指令，随时打断或加速 | 不用等它把流程走完 |
+
+支撑这些的是三样东西：
+
+- **客户大脑**：账号档案（只读）、客户配置（重要改动先确认）、成长记录（按日期追加），全在包外 `client/`，升级不动；
+- **十项质量红线**：不编、不泛、兑现、生产与质检分开、一主变量、可执行、合规、不施压、重组不失真、对标不挪用；
+- **对外口径**：客户侧看不到任何技术标识，被问“你是什么技能”只答系统名。
 
 ### 拍摄对标
 
@@ -33,24 +48,46 @@ dae-studio 的几个特点：
 
 ## 快速开始
 
-三种装法，选一种即可。
+装法分两类：**有 Skills CLI 的宿主一条命令搞定；没有的（豆包、WorkBuddy 等）手动放目录。**
 
-**1）有 Skills 目录的 Agent（Claude Code、Trae 等）**
+### 一条命令（覆盖 70+ 宿主）
 
 ```bash
-git clone https://github.com/Daeeer/Dae-skills.git
-cp -r Dae-skills/dae-studio ~/.claude/skills/dae-studio
+npx -y skills add Daeeer/Dae-skills -g --all          # 全部技能，装到所有检测到的宿主
+npx -y skills add Daeeer/Dae-skills -g -s dae-studio   # 只装这一个
+npx -y skills add Daeeer/Dae-skills -l                 # 只看仓库里有哪些技能，不装
 ```
 
-把 `dae-studio` 换成你要装的技能目录名。装完新开一个会话，直接说“今天拍什么”或“写条稿子”。
+技能统一落在 `~/.agents/skills/`，再自动链接到各宿主的技能目录。只想装给某一个宿主，用 `-a`：
 
-**2）豆包等支持知识库 / 文件的宿主**
+| 宿主 | 参数 | 宿主 | 参数 |
+|---|---|---|---|
+| Claude Code | `-a claude-code` | Cursor | `-a cursor` |
+| Codex | `-a codex` | Windsurf | `-a windsurf` |
+| Cline | `-a cline` | Zed | `-a zed` |
+| Trae | `-a trae` | Trae 国内版 | `-a trae-cn` |
+| 通义灵码 | `-a lingma` | Qoder | `-a qoder` |
+| Qwen Code | `-a qwen-code` | 腾讯 CodeBuddy | `-a codebuddy` |
+| Kimi Code CLI | `-a kimi-code-cli` | GitHub Copilot | `-a github-copilot` |
+| Gemini CLI | `-a gemini-cli` | Amp / Goose / Devin | `-a amp` / `-a goose` / `-a devin` |
+| 通用落点（任何读 `~/.agents/skills` 的宿主） | `-a universal` | 全部 | `-a '*'` |
 
-把技能目录整体上传为技能或知识库，`SKILL.md` 设为指令。dae-studio 的 `client/` 要单独放一个可读写目录，别塞进技能包里。
+`-a` 后可用的宿主名很全，包括 aider-desk、antigravity、astrbot、augment、codearts-agent、codestudio、continue、crush、droid、junie、kiro-cli、kode、opencode、openhands、qwen-code、roo、warp、zencoder 等；写错名字时 CLI 会把完整列表打出来。
 
-**3）只要一个压缩包**
+### 没有 CLI 的宿主（豆包、WorkBuddy 等）
 
-到 [Releases](https://github.com/Daeeer/Dae-skills/releases) 下载 `dae-studio.zip`，解压后按上面任一方式装。包里不含任何客户资料。
+豆包、WorkBuddy、WPS 这类客户端不在 Skills CLI 的列表里，走手动装，效果一样：
+
+1. 下载 [Release](https://github.com/Daeeer/Dae-skills/releases) 里的 zip，或 `git clone` 仓库；
+2. 把整个技能目录（含 `SKILL.md`、`references/`、`templates/`、`scripts/`）放进该客户端的技能目录或导入入口——各版本路径不同，以你客户端里显示为准；
+3. dae-studio 的 `client/` 另放一个可读写目录，**别塞进技能目录**；
+4. 新开一个会话，说“今天拍什么”验证。
+
+手动装的 dae-studio 依然支持版本检查：在技能目录里跑 `node scripts/update.mjs --check`，会报当前版本和是否被识别。
+
+### 只要一个压缩包
+
+到 [Releases](https://github.com/Daeeer/Dae-skills/releases) 下载 `dae-studio-*.zip`，解压后按上面任一方式装。包里不含任何客户资料。
 
 ## 用起来是什么样
 
@@ -90,8 +127,13 @@ node scripts/update.mjs --apply   # 确认后执行
 ## 更新
 
 ```bash
-cd Dae-skills && git pull
+cd Dae-skills && git pull                            # git 装的
+npx -y skills add Daeeer/Dae-skills -g -s dae-studio  # npx 装的，重装一次即可
 ```
+
+npx 装在 `~/.agents/skills/dae-studio`，更新脚本会自动找到这个位置：下载新包后在新包目录跑 `node scripts/update.mjs`，它先报“已安装 v旧 → 覆盖 N 个文件”，确认再加 `--apply`。
+
+两种方式都只换框架文件。`client/` 在包外，客户配置不会被动到——这也是 dae-studio 敢做公开仓库的原因。
 
 dae-studio 也可以直接问 Agent“有没有新版本”，它会读 `dae-studio/manifest.json` 和远端比对：
 
