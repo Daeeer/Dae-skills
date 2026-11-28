@@ -1,0 +1,195 @@
+{
+  "name": "dae-studio",
+  "schema": 1,
+  "version": "1.0.3",
+  "generated_at": "2026-11-28",
+  "skill_metadata_version": "1.0.3",
+  "user_data": {
+    "excludes": [
+      "client/**",
+      "client/.backup/**"
+    ],
+    "note": "客户数据在包外；更新只替换 framework / 冲突处理 user-editable，永不写入 client。"
+  },
+  "counts": {
+    "total": 29,
+    "framework": 21,
+    "user_editable": 8
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 3880,
+      "sha256": "932d39a9f8d8b04a8f9d6b3d231b3c79bdf402cb47d041a46fb1b63178e800ce",
+      "owner": "framework"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 785,
+      "sha256": "9d1493490a126ea180019ed779653b0d4bb6ba0e1cf04ef19e9fd047c832a853",
+      "owner": "framework"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10849,
+      "sha256": "b62304ec985532de525cbd666b8b49000fe769c692111a9c7d2242b8308c2cf7",
+      "owner": "framework"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 26179,
+      "sha256": "77dc3f777e5ea542c96a93e61b36047f0789933f0c8ae15e1bc43d2f4c0b2fb4",
+      "owner": "framework"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "f5e5c9534532840fcd45bb002e69ed85c61dba2753450e26b448b7df1481e24d",
+      "owner": "framework"
+    },
+    {
+      "path": "evals/cases.md",
+      "bytes": 13440,
+      "sha256": "e6745b6151e852e09217727bf2f0bef6bc4f49778390b40462d37e937aa60485",
+      "owner": "framework"
+    },
+    {
+      "path": "evals/rubric.md",
+      "bytes": 2115,
+      "sha256": "d2efdfd74de7ec9f9470c610a61b6a33cdda484966d066ebd67559841b35ac93",
+      "owner": "framework"
+    },
+    {
+      "path": "references/01-账号档案与定位.md",
+      "bytes": 12527,
+      "sha256": "913cb82eb1b1ea98e11d11c24d5c7b9dc20be038bd45cfade5737209edc137fd",
+      "owner": "framework"
+    },
+    {
+      "path": "references/02-选题.md",
+      "bytes": 7483,
+      "sha256": "d56b411e9ee9425d94b2dbc91c95e412067b8b04d815134594818b6df5cc51be",
+      "owner": "framework"
+    },
+    {
+      "path": "references/03-结构.md",
+      "bytes": 8263,
+      "sha256": "7ea53a45b7ab1de67f637ff28a277a96dd7b677bb5501189c0947cdc4b3cffe1",
+      "owner": "framework"
+    },
+    {
+      "path": "references/04-写稿.md",
+      "bytes": 11248,
+      "sha256": "0d2f8b3579a25cca814e34847b59cbe2c220f43383bbb648f48e8c4a29ff1313",
+      "owner": "framework"
+    },
+    {
+      "path": "references/05-审稿.md",
+      "bytes": 6407,
+      "sha256": "dc1fd684d47f76879bdb18a2cf00a925acf10d0bd3ddf7f33ac376432abe905d",
+      "owner": "framework"
+    },
+    {
+      "path": "references/06-标题与发布.md",
+      "bytes": 6552,
+      "sha256": "1bdf448bb5dd131f5db8f721e7656150cbd6521349baeb99693305a2bcf3ff7c",
+      "owner": "framework"
+    },
+    {
+      "path": "references/07-复盘.md",
+      "bytes": 5614,
+      "sha256": "ced35aaddddc80c0fb5823f1b2536f6250da3e40c73d1aaa836dae7ab755438e",
+      "owner": "framework"
+    },
+    {
+      "path": "references/08-系列与变现.md",
+      "bytes": 6314,
+      "sha256": "721b40af2904cae208fb82cc845b9f9ad15c86c72fb367c6e698408966a98f18",
+      "owner": "framework"
+    },
+    {
+      "path": "references/09-素材库.md",
+      "bytes": 8469,
+      "sha256": "eabeff088c3636dbd73df8242c94d61253db5af511820e955e873c4127465241",
+      "owner": "framework"
+    },
+    {
+      "path": "references/10-质检清单.md",
+      "bytes": 4585,
+      "sha256": "b2162ac6c6ea68c808f65d954ea1890d0f955b8379b95154c584cf9a7f29bcba",
+      "owner": "framework"
+    },
+    {
+      "path": "references/11-前采执行说明.md",
+      "bytes": 5162,
+      "sha256": "a5fa50af151bbda025834739d744ccb16f4a5a6ac3eebd2a6e5b6f62dcc6d01d",
+      "owner": "framework"
+    },
+    {
+      "path": "scripts/build-manifest.mjs",
+      "bytes": 5920,
+      "sha256": "876d8987a8f33a9ca74dac9424e3bee307dd5462b43cfa0a7bb8c82e31218bd1",
+      "owner": "framework"
+    },
+    {
+      "path": "scripts/legacy.json",
+      "bytes": 2559,
+      "sha256": "0e4e916571a50eb54bce9697b8860cc96692245a94130248d0ee14a622f87f0c",
+      "owner": "framework"
+    },
+    {
+      "path": "scripts/update.mjs",
+      "bytes": 13506,
+      "sha256": "357ba7734025707e2715793a1d48915ed513af6da594276f10878b4233cd11d5",
+      "owner": "framework"
+    },
+    {
+      "path": "templates/前采-线上信息表.md",
+      "bytes": 14250,
+      "sha256": "d0b2e5296ab3d0e0afa446773726dca88b68d72798f3c4552285eec98e8090a1",
+      "owner": "user-editable"
+    },
+    {
+      "path": "templates/前采-线下采编表.md",
+      "bytes": 15490,
+      "sha256": "40fc97791b510484f211300e19093a8c1f188af07789ae519b3e0a72f4622231",
+      "owner": "user-editable"
+    },
+    {
+      "path": "templates/复盘卡.md",
+      "bytes": 809,
+      "sha256": "bfad3c615878331ed2e35ae6b0aaa02bdea28a4609a74a05c530b50ffb6c652d",
+      "owner": "user-editable"
+    },
+    {
+      "path": "templates/客户配置.md",
+      "bytes": 4324,
+      "sha256": "998f7d962ce07cafb8d3a7d059c99b8d3832d50c545f0cd7106a021682a4f5d1",
+      "owner": "user-editable"
+    },
+    {
+      "path": "templates/标题包.md",
+      "bytes": 922,
+      "sha256": "5a3ec0a2de8fff9480fbe2cf291b5d21426172f411cac281926a7c1956e83adb",
+      "owner": "user-editable"
+    },
+    {
+      "path": "templates/脚本包.md",
+      "bytes": 3004,
+      "sha256": "1b13579212b7e51d5dbf1d030b58ddc79bd09f1815266db3ee5666fdcbd064e2",
+      "owner": "user-editable"
+    },
+    {
+      "path": "templates/账号档案.md",
+      "bytes": 2225,
+      "sha256": "1af6ac1de7b4db7c01a862875e5c13b8669f12310ef14e973d96936bf6dcd0ce",
+      "owner": "user-editable"
+    },
+    {
+      "path": "templates/选题卡.md",
+      "bytes": 636,
+      "sha256": "73e7ef3410d3da7b3e4ccd85f0b8d7d90f57ffff660f6bf7097ccaee97e758a8",
+      "owner": "user-editable"
+    }
+  ]
+}

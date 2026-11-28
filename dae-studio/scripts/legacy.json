@@ -1,0 +1,30 @@
+{
+  "name": "content-production-system",
+  "note": "旧版（包内建 client/）的文件指纹，用于确认可安全迁移并退役旧目录",
+  "files": {
+    "NOTICE.md": "b0a11c2c61eb3b4de590e6a75700985baeb958144e6ac13088655845a29e705e",
+    "README.md": "95753576bd4517467a0c724189723014df05a7d394d30e09c70c84e43782ce27",
+    "SKILL.md": "4b3c3b11f5e452334a0be0fb147fa4fbf91c6403179441da7093515f9438c3fe",
+    "evals/cases.md": "a6bf67a3c7fdbe9448f94cc5981d39461567541ae811f4dfb21108fdbc3bd35a",
+    "evals/rubric.md": "c470fd5fd8e5bd4f92808d8382f246269ddf85d0c65d6038022e9c5f6c27a723",
+    "references/01-账号档案与定位.md": "913cb82eb1b1ea98e11d11c24d5c7b9dc20be038bd45cfade5737209edc137fd",
+    "references/02-选题.md": "d56b411e9ee9425d94b2dbc91c95e412067b8b04d815134594818b6df5cc51be",
+    "references/03-结构.md": "7ea53a45b7ab1de67f637ff28a277a96dd7b677bb5501189c0947cdc4b3cffe1",
+    "references/04-写稿.md": "0d2f8b3579a25cca814e34847b59cbe2c220f43383bbb648f48e8c4a29ff1313",
+    "references/05-审稿.md": "dc1fd684d47f76879bdb18a2cf00a925acf10d0bd3ddf7f33ac376432abe905d",
+    "references/06-标题与发布.md": "1bdf448bb5dd131f5db8f721e7656150cbd6521349baeb99693305a2bcf3ff7c",
+    "references/07-复盘.md": "ced35aaddddc80c0fb5823f1b2536f6250da3e40c73d1aaa836dae7ab755438e",
+    "references/08-系列与变现.md": "721b40af2904cae208fb82cc845b9f9ad15c86c72fb367c6e698408966a98f18",
+    "references/09-素材库.md": "eabeff088c3636dbd73df8242c94d61253db5af511820e955e873c4127465241",
+    "references/10-质检清单.md": "b330c0af5784bfc1d14d4cdd6ab39b97f21ee1ef505c3858cf825352e97eca49",
+    "references/11-前采执行说明.md": "a5fa50af151bbda025834739d744ccb16f4a5a6ac3eebd2a6e5b6f62dcc6d01d",
+    "templates/前采-线上信息表.md": "d0b2e5296ab3d0e0afa446773726dca88b68d72798f3c4552285eec98e8090a1",
+    "templates/前采-线下采编表.md": "40fc97791b510484f211300e19093a8c1f188af07789ae519b3e0a72f4622231",
+    "templates/复盘卡.md": "bfad3c615878331ed2e35ae6b0aaa02bdea28a4609a74a05c530b50ffb6c652d",
+    "templates/客户配置.md": "92c1e6f17f06c1ab7566f75e8cd25a2497973478aeb28ffed87622008a2098ba",
+    "templates/标题包.md": "5a3ec0a2de8fff9480fbe2cf291b5d21426172f411cac281926a7c1956e83adb",
+    "templates/脚本包.md": "1b13579212b7e51d5dbf1d030b58ddc79bd09f1815266db3ee5666fdcbd064e2",
+    "templates/账号档案.md": "1af6ac1de7b4db7c01a862875e5c13b8669f12310ef14e973d96936bf6dcd0ce",
+    "templates/选题卡.md": "73e7ef3410d3da7b3e4ccd85f0b8d7d90f57ffff660f6bf7097ccaee97e758a8"
+  }
+}
