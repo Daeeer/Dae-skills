@@ -5,6 +5,20 @@
 - 次版本：新增能力或方法，不影响已有配置；
 - 修版本：措辞、错字、检查项微调。
 
+## [1.0.4] · 2026-11-28
+
+修版本。适配 `npx skills add` 的安装方式，不改交付格式和配置字段。
+
+### 修复
+
+- 更新脚本补上 `~/.agents/skills/dae-studio`（`npx skills add` 的通用落点）和 `~/.agents/skills/content-production-system` 两处探测。原先把用 npx 装的技能当成“未安装”，会往 `~/.dae/install/` 再装一份，出现两个入口。
+
+### 验证
+
+- `npx -y skills add Daeeer/Dae-skills -l` 能列出 2 个技能；
+- `npx -y skills add Daeeer/Dae-skills -g --all` 两个技能都装好，`SKILL.md`、`VERSION`、`manifest.json`、`scripts/` 完整；
+- 装完在技能目录里跑 `node scripts/build-manifest.mjs --check` 通过，`node scripts/update.mjs --check` 能认出这个安装位置。
+
 ## [1.0.3] · 2026-11-28
 
 首个对外发布版。开发期间内部迭代过 1.0.0～1.0.2（结构分离 → 更新脚本 → 迁移演练与文档），未单独对外发布，内容合并在此版本。仓库：`https://github.com/Daeeer/Dae-skills` 下的 `dae-studio/`。

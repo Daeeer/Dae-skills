@@ -114,6 +114,7 @@ function installCandidates() {
   if (process.env.DAE_SKILL_DIR) return [resolve(process.env.DAE_SKILL_DIR)]
   return [
     join(HOME, '.doubao/agent_mode/workspace/.user_skills/dae-studio'),
+    join(HOME, '.agents/skills/dae-studio'),          // npx skills add 的通用落点
     join(HOME, '.claude/skills/dae-studio'),
     join(process.cwd(), '.claude/skills/dae-studio'),
     join(HOME, '.dae/install/dae-studio')
@@ -125,6 +126,7 @@ function legacyCandidates(installDir) {
   const parents = new Set([
     dirname(installDir),
     join(HOME, '.doubao/agent_mode/workspace/.user_skills'),
+    join(HOME, '.agents/skills'),
     join(HOME, '.claude/skills'),
     join(process.cwd(), '.claude/skills'),
     join(HOME, '.dae/install')

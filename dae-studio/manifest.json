@@ -1,9 +1,9 @@
 {
   "name": "dae-studio",
   "schema": 1,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "generated_at": "2026-11-28",
-  "skill_metadata_version": "1.0.3",
+  "skill_metadata_version": "1.0.4",
   "user_data": {
     "excludes": [
       "client/**",
@@ -19,8 +19,8 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 3880,
-      "sha256": "932d39a9f8d8b04a8f9d6b3d231b3c79bdf402cb47d041a46fb1b63178e800ce",
+      "bytes": 4642,
+      "sha256": "62aa299ae08befa66bb26c11f8ffaea59e15736558a4ed2e9c0c5cd12e8a2502",
       "owner": "framework"
     },
     {
@@ -31,20 +31,20 @@
     },
     {
       "path": "README.md",
-      "bytes": 10849,
-      "sha256": "b62304ec985532de525cbd666b8b49000fe769c692111a9c7d2242b8308c2cf7",
+      "bytes": 11305,
+      "sha256": "5b810ccdb7d3e83d7f7985c96be6706055e7a571822af154e221f871d14ee8fd",
       "owner": "framework"
     },
     {
       "path": "SKILL.md",
       "bytes": 26179,
-      "sha256": "77dc3f777e5ea542c96a93e61b36047f0789933f0c8ae15e1bc43d2f4c0b2fb4",
+      "sha256": "d68962d3ea67b9c2e346883b9dcd3df5a8238d23e721b0614b95ab3bb1584542",
       "owner": "framework"
     },
     {
       "path": "VERSION",
       "bytes": 6,
-      "sha256": "f5e5c9534532840fcd45bb002e69ed85c61dba2753450e26b448b7df1481e24d",
+      "sha256": "d1b77b88f4b9f675a900e4143ac768a21218623cfe1703ca43162388c3271bd6",
       "owner": "framework"
     },
     {
@@ -139,8 +139,8 @@
     },
     {
       "path": "scripts/update.mjs",
-      "bytes": 13506,
-      "sha256": "357ba7734025707e2715793a1d48915ed513af6da594276f10878b4233cd11d5",
+      "bytes": 13628,
+      "sha256": "b03186ebe64727e83b489b0eb5b3151010a6880017b27bdd15b8868f9f846bc4",
       "owner": "framework"
     },
     {

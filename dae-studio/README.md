@@ -96,6 +96,15 @@ dae-studio/
 
 SKILL.md 启动时按这个顺序找 `client/`：当前工作目录 → `~/.dae/client/` → `~/.dae/<客户标识>/client/` → 随包档案。三处都没有才按“资料缺失”处理。
 
+### 有 Skills CLI 的宿主（一条命令）
+
+```bash
+npx -y skills add Daeeer/Dae-skills -g --all     # 装全部技能
+npx -y skills add Daeeer/Dae-skills -g -s dae-studio   # 只装这一个
+```
+
+装到 `~/.agents/skills/dae-studio`，并自动链接到 Codex、Cursor、Cline、Claude Code、Devin、Goose 等宿主。装完确认 `SKILL.md`、`VERSION`、`manifest.json`、`scripts/` 都在同一目录里——更新脚本靠它们判断版本。
+
 ### Claude Code / 支持 `.claude/skills` 的宿主
 
 1. 把框架文件夹放到项目的 `.claude/skills/dae-studio/`（或全局 skills 目录）；
