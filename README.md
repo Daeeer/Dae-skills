@@ -1,6 +1,6 @@
 # Dae-skills
 
-[![dae-studio](https://img.shields.io/badge/dae--studio-v1.0.4-111111.svg?style=flat-square)](dae-studio/VERSION)
+[![dae-studio](https://img.shields.io/badge/dae--studio-v1.1.0-111111.svg?style=flat-square)](dae-studio/VERSION)
 [![skills](https://img.shields.io/badge/skills-2-111111.svg?style=flat-square)](#全部技能)
 
 **作者**：Dae.
