@@ -1,9 +1,9 @@
 {
   "name": "dae-studio",
   "schema": 1,
-  "version": "1.0.4",
-  "generated_at": "2026-11-28",
-  "skill_metadata_version": "1.0.4",
+  "version": "1.1.0",
+  "generated_at": "2026-12-09",
+  "skill_metadata_version": "1.1.0",
   "user_data": {
     "excludes": [
       "client/**",
@@ -12,15 +12,15 @@
     "note": "客户数据在包外；更新只替换 framework / 冲突处理 user-editable，永不写入 client。"
   },
   "counts": {
-    "total": 29,
-    "framework": 21,
+    "total": 30,
+    "framework": 22,
     "user_editable": 8
   },
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 4642,
-      "sha256": "62aa299ae08befa66bb26c11f8ffaea59e15736558a4ed2e9c0c5cd12e8a2502",
+      "bytes": 6106,
+      "sha256": "143a8617046cbc1b94d853074e87444bdd769f782d47213b553fb44c5401f158",
       "owner": "framework"
     },
     {
@@ -31,20 +31,20 @@
     },
     {
       "path": "README.md",
-      "bytes": 11305,
-      "sha256": "5b810ccdb7d3e83d7f7985c96be6706055e7a571822af154e221f871d14ee8fd",
+      "bytes": 11395,
+      "sha256": "7df17abfcb6e5d74118b2493a05a61b3305d2c4d821e4c72c84af98d718773fd",
       "owner": "framework"
     },
     {
       "path": "SKILL.md",
-      "bytes": 26179,
-      "sha256": "d68962d3ea67b9c2e346883b9dcd3df5a8238d23e721b0614b95ab3bb1584542",
+      "bytes": 27652,
+      "sha256": "e6c3fc68033b548062130e4dae4dedbb90e2750b84b1842d48b07ddb5481e7cf",
       "owner": "framework"
     },
     {
       "path": "VERSION",
       "bytes": 6,
-      "sha256": "d1b77b88f4b9f675a900e4143ac768a21218623cfe1703ca43162388c3271bd6",
+      "sha256": "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8",
       "owner": "framework"
     },
     {
@@ -123,6 +123,12 @@
       "path": "references/11-前采执行说明.md",
       "bytes": 5162,
       "sha256": "a5fa50af151bbda025834739d744ccb16f4a5a6ac3eebd2a6e5b6f62dcc6d01d",
+      "owner": "framework"
+    },
+    {
+      "path": "references/12-账号数据体检.md",
+      "bytes": 7935,
+      "sha256": "e08d2a2034273f76b0ae92edf132ee592032e81d40046a0bc8dcb7886440a0b2",
       "owner": "framework"
     },
     {
