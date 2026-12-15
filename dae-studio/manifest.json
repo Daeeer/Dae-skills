@@ -1,9 +1,9 @@
 {
   "name": "dae-studio",
   "schema": 1,
-  "version": "1.1.0",
-  "generated_at": "2026-12-09",
-  "skill_metadata_version": "1.1.0",
+  "version": "1.3.0",
+  "generated_at": "2026-12-15",
+  "skill_metadata_version": "1.3.0",
   "user_data": {
     "excludes": [
       "client/**",
@@ -12,15 +12,15 @@
     "note": "客户数据在包外；更新只替换 framework / 冲突处理 user-editable，永不写入 client。"
   },
   "counts": {
-    "total": 30,
-    "framework": 22,
+    "total": 31,
+    "framework": 23,
     "user_editable": 8
   },
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 6106,
-      "sha256": "143a8617046cbc1b94d853074e87444bdd769f782d47213b553fb44c5401f158",
+      "bytes": 10044,
+      "sha256": "48443cf0fd65c0406b11d817e030aad5906e8b438ed705760dd25bb2c0ec1119",
       "owner": "framework"
     },
     {
@@ -31,20 +31,20 @@
     },
     {
       "path": "README.md",
-      "bytes": 11395,
-      "sha256": "7df17abfcb6e5d74118b2493a05a61b3305d2c4d821e4c72c84af98d718773fd",
+      "bytes": 11944,
+      "sha256": "ce31405b0c7f1e765c0a00daa6776db09caf2a0ffd1179c02e22b7b3ee07d16e",
       "owner": "framework"
     },
     {
       "path": "SKILL.md",
-      "bytes": 27652,
-      "sha256": "e6c3fc68033b548062130e4dae4dedbb90e2750b84b1842d48b07ddb5481e7cf",
+      "bytes": 33162,
+      "sha256": "83192e16df0563f87382b955f11abebf18c0aa90b8d47e353912c5c962901554",
       "owner": "framework"
     },
     {
       "path": "VERSION",
       "bytes": 6,
-      "sha256": "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8",
+      "sha256": "64d23f858ef51b0f996e4966d4e27c0371b437e2d2787890b1f7ad22d4ec5663",
       "owner": "framework"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "path": "references/02-选题.md",
-      "bytes": 7483,
-      "sha256": "d56b411e9ee9425d94b2dbc91c95e412067b8b04d815134594818b6df5cc51be",
+      "bytes": 7669,
+      "sha256": "bdfb63ef7d9603b590e2f2389174995f9f6f9cc3f2ec5f1c03552e81f7bd9561",
       "owner": "framework"
     },
     {
@@ -109,8 +109,8 @@
     },
     {
       "path": "references/09-素材库.md",
-      "bytes": 8469,
-      "sha256": "eabeff088c3636dbd73df8242c94d61253db5af511820e955e873c4127465241",
+      "bytes": 8868,
+      "sha256": "ec28474ac9b3a6596bf45b40567b28c5fa7924caca1ef074748a6b67e51962cc",
       "owner": "framework"
     },
     {
@@ -135,6 +135,12 @@
       "path": "scripts/build-manifest.mjs",
       "bytes": 5920,
       "sha256": "876d8987a8f33a9ca74dac9424e3bee307dd5462b43cfa0a7bb8c82e31218bd1",
+      "owner": "framework"
+    },
+    {
+      "path": "scripts/check-update.mjs",
+      "bytes": 3072,
+      "sha256": "943d65d664e91d41386be5996b20a34eac83012c372fa4e4d5f0255880e6c494",
       "owner": "framework"
     },
     {
@@ -169,8 +175,8 @@
     },
     {
       "path": "templates/客户配置.md",
-      "bytes": 4324,
-      "sha256": "998f7d962ce07cafb8d3a7d059c99b8d3832d50c545f0cd7106a021682a4f5d1",
+      "bytes": 4775,
+      "sha256": "ae34642c1265a5c7e46914cf7b90d04f9d40be2a1a06444f98f4e0a92b86257f",
       "owner": "user-editable"
     },
     {
