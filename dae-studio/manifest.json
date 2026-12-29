@@ -1,9 +1,9 @@
 {
   "name": "dae-studio",
   "schema": 1,
-  "version": "1.5.0",
-  "generated_at": "2026-12-15",
-  "skill_metadata_version": "1.5.0",
+  "version": "1.5.1",
+  "generated_at": "2026-12-29",
+  "skill_metadata_version": "1.5.1",
   "user_data": {
     "excludes": [
       "client/**",
@@ -12,15 +12,15 @@
     "note": "客户数据在包外；更新只替换 framework / 冲突处理 user-editable，永不写入 client。"
   },
   "counts": {
-    "total": 31,
-    "framework": 23,
+    "total": 32,
+    "framework": 24,
     "user_editable": 8
   },
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 14146,
-      "sha256": "a38d0657846712cf7d3ccefbea598b63f565a19c73bc9d64b5fd813cca1d1704",
+      "bytes": 15026,
+      "sha256": "c2e455debbb26b2fd60a217e09eb589bc4e6c4bc8f1f48a4567c9f1cb2a4c34f",
       "owner": "framework"
     },
     {
@@ -38,13 +38,13 @@
     {
       "path": "SKILL.md",
       "bytes": 34845,
-      "sha256": "a20fe53cc07033bfdfa7ad4e79c3ea581dd7f749072ba567f2f0305f01bcfd5e",
+      "sha256": "a5abd310c35d9e933085a8146404c542b79375fe3b1d153fa2ad4c2a83e962e2",
       "owner": "framework"
     },
     {
       "path": "VERSION",
       "bytes": 6,
-      "sha256": "acb57a7135b2d7d6e665f67f056e21353023b93835f54def1ae523bf76f1bfb3",
+      "sha256": "dfe7d71b3f428eb73ed853f8fded65e2986896e21d69f45ebf06bb623b450e14",
       "owner": "framework"
     },
     {
@@ -141,6 +141,12 @@
       "path": "scripts/check-update.mjs",
       "bytes": 3072,
       "sha256": "943d65d664e91d41386be5996b20a34eac83012c372fa4e4d5f0255880e6c494",
+      "owner": "framework"
+    },
+    {
+      "path": "scripts/check-version.mjs",
+      "bytes": 4398,
+      "sha256": "ead6d2d2237032d5e76a60ee8f32689d73bd5fe355586056c776aff6df800511",
       "owner": "framework"
     },
     {

@@ -5,6 +5,23 @@
 - 次版本：新增能力或方法，不影响已有配置；
 - 修版本：措辞、错字、检查项微调。
 
+## [1.5.1] · 2026-12-15
+
+修版本。新增版本号一致性自检脚本，修掉仓库根 README 徽章长期停在旧版本的问题。不改交付格式，不碰客户资料（`client/`）。
+
+### 新增
+
+- `scripts/check-version.mjs`：以 `VERSION` 为唯一真源，检查并回写 `SKILL.md` 的 `dae-version`、`manifest.json` 的版本字段和仓库根 `README.md` 的徽章；`CHANGELOG.md` 顶部条目只检查不回写。支持 `--apply` 按 `VERSION` 回写，`--set X.Y.Z` 整体升版并回写。
+
+### 修复
+
+- 仓库根 `README.md` 的 dae-studio 徽章由写死的 v1.3.0 改为与 `VERSION` 一致。
+
+### 约束
+
+- `VERSION` 是版本号唯一真源；改版本先改它，再跑 `node scripts/check-version.mjs --apply` 对齐其余位置。
+- 新增或删除包内文件后必须重跑 `node scripts/build-manifest.mjs`，否则清单自检不通过。
+
 ## [1.5.0] · 2026-12-15
 
 次版本。新增“前采批次”与素材状态初判：定制阶段录完的前采可直接作为首个录制批次入库，素材存量由系统先判、用户只纠偏。不改交付格式（仍四段式）、不碰客户资料（`client/`）。

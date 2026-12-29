@@ -1,6 +1,6 @@
 # Dae-skills
 
-[![dae-studio](https://img.shields.io/badge/dae--studio-v1.3.0-111111.svg?style=flat-square)](dae-studio/VERSION)
+[![dae-studio](https://img.shields.io/badge/dae--studio-v1.5.1-111111.svg?style=flat-square)](dae-studio/VERSION)
 [![skills](https://img.shields.io/badge/skills-2-111111.svg?style=flat-square)](#全部技能)
 
 **作者**：Dae.
@@ -166,11 +166,15 @@ Dae-skills/
 
 - 技能目录名即技能名，仓库里不出现客户姓名、客户资料；
 - `dae-studio` 这类需要长期记忆的技能，客户数据一律在包外，仓库只放框架；
-- 发版前跑一次自检，清单不一致就发不出去：
+- 发版前跑一遍自检，版本号不一致或清单不一致都发不出去：
 
 ```bash
-cd dae-studio && node scripts/build-manifest.mjs --check
+cd dae-studio
+node scripts/check-version.mjs --apply    # 版本号：以 VERSION 为准，回写 SKILL.md / manifest.json / README 徽章
+node scripts/build-manifest.mjs --check   # 清单：文件哈希与归属
 ```
+
+`VERSION` 是唯一真源，其余位置都由上面这条命令对齐；`CHANGELOG.md` 顶部条目需人工补写，脚本只检查。要整体升版本，用 `node scripts/check-version.mjs --set 1.6.0`。
 
 ## 反馈
 

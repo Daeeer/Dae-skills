@@ -5,7 +5,7 @@ metadata:
   dae-series: content-studio
   dae-role: 主控 / 生产
   dae-stage: 选题 → 写稿 → 标题 → 发布检查 → 复盘
-  dae-version: 1.5.0
+  dae-version: 1.5.1
   dae-package: framework
   dae-repo: https://github.com/Daeeer/Dae-skills
   dae-repo-path: dae-studio
